@@ -1,0 +1,12 @@
+# Theme. Streamlit's default accent is red; a gold project should look like one.
+# Streamlit Cloud reads this file automatically — no code changes needed.
+[theme]
+base = "dark"
+primaryColor = "#D4AF37"              # metallic gold
+backgroundColor = "#0D0F14"
+secondaryBackgroundColor = "#171A21"
+textColor = "#E8E9ED"
+font = "sans serif"
+
+[server]
+runOnSave = true

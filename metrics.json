@@ -1,0 +1,97 @@
+{
+  "features": [
+    "SPX",
+    "USO",
+    "SLV",
+    "EUR/USD"
+  ],
+  "target": "GLD",
+  "target_description": "SPDR Gold Shares (GLD) ETF share price in USD - NOT gold per troy ounce",
+  "feature_ranges": {
+    "SPX": [
+      676.530029,
+      2872.870117
+    ],
+    "USO": [
+      7.96,
+      117.480003
+    ],
+    "SLV": [
+      8.85,
+      47.259998
+    ],
+    "EUR/USD": [
+      1.039047,
+      1.598798
+    ]
+  },
+  "target_range": [
+    70.0,
+    184.589996
+  ],
+  "data_period": [
+    "2008-01-02",
+    "2018-05-16"
+  ],
+  "n_rows": 2290,
+  "feature_importances": {
+    "SPX": 0.16919287747725648,
+    "USO": 0.035772903354547636,
+    "SLV": 0.7655105006657025,
+    "EUR/USD": 0.0295237185024933
+  },
+  "metrics": {
+    "naive_random_split": {
+      "r2": 0.9900245384549384,
+      "mae": 1.2356137487336274,
+      "rmse": 2.3387057370209554
+    },
+    "honest_chronological_split": {
+      "r2": -0.4533911192835345,
+      "mae": 4.492924499934496,
+      "rmse": 5.835899554670502
+    },
+    "baseline_persistence": {
+      "r2": 0.9582758209280497,
+      "mae": 0.730930456331878,
+      "rmse": 0.9888045532792404
+    },
+    "baseline_train_mean": {
+      "r2": -0.1460412676966969,
+      "mae": 4.14036692416478,
+      "rmse": 5.1822300160924515
+    },
+    "linear_regression_chronological": {
+      "r2": -0.4440380191710669,
+      "mae": 4.64127135018161,
+      "rmse": 5.817091178750448
+    },
+    "next_day_return_forecast": {
+      "r2": -0.05031825773285514,
+      "mae": 0.006152830054911247,
+      "rmse": 0.008336243715982194,
+      "directional_accuracy": 0.5327510917030568
+    }
+  },
+  "sklearn_version": "1.6.1",
+  "trained_at": "2026-07-15 12:16 UTC",
+  "seed": 42,
+  "distribution_shift": {
+    "train_period": [
+      "2008-01-02",
+      "2016-04-13"
+    ],
+    "test_period": [
+      "2016-04-14",
+      "2018-05-16"
+    ],
+    "train_SPX_range": [
+      676.530029,
+      2130.820068
+    ],
+    "test_SPX_range": [
+      2000.540039,
+      2872.870117
+    ]
+  }
+}

@@ -1,3 +1,17 @@
-streamlit
-numpy
-scikit-learn
+# App dependencies
+#
+# scikit-learn is PINNED EXACTLY and must stay in sync with the version that
+# created model.pkl. Loading a pickle across scikit-learn versions raises
+# InconsistentVersionWarning and, per scikit-learn's own docs, "might lead to
+# breaking code or invalid results". The previous version of this file pinned
+# nothing, so every rebuild silently pulled the newest scikit-learn.
+# If you retrain, train.py prints the version to pin here.
+scikit-learn==1.6.1
+
+streamlit>=1.30,<2
+numpy>=1.26,<3
+pandas>=2.0,<4        # imported by app.py; previously missing and only worked
+                      # by accident via streamlit's transitive dependency
+
+# Needed only by train.py (charts). Safe to remove if you deploy the app alone.
+matplotlib>=3.7,<4
