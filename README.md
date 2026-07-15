@@ -10,7 +10,7 @@ reports on this dataset is an artifact of **temporal leakage**.
 > Meanwhile a one-line baseline — *"tomorrow's price = today's price"* — scores **R² = 0.96**
 > and beats the model outright.
 
-**Live demo:** _(redeploy and paste the link here)_
+**Live demo:** _(https://gold-price-prediction-app-vm3tonbwc2prswwiopatsi.streamlit.app/)_
 
 ---
 
